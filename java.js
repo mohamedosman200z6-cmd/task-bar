@@ -1,8 +1,13 @@
 window.onload = function() {
-    alert("أهلاً يا صديقي! ده تطبيق مهام صغير من صنع إيدي، جربه وقولي رأيك.");
-    createBubbles(); // استدعاء فقاعاتك الجميلة
+    createBubbles();
+    const welcome = document.getElementById('welcome-msg');
+    welcome.classList.add('show');
+    
+    setTimeout(() => {
+        welcome.classList.remove('show');
+    }, 5000);
 };
-
+createBubbles();
 let input = document.getElementsByClassName("input")[0];
 let submit = document.getElementsByClassName("add")[0];
 let divTaks = document.getElementsByClassName("tasks")[0];
